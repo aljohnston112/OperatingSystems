@@ -1,0 +1,4 @@
+*.o
+program
+compile_commands.json
+.idea/
